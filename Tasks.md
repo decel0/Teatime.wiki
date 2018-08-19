@@ -9,6 +9,7 @@ Todo (prioritized)
 - SSL for IMAP and SMTP
 - Week selector for topics (show topics modified that week; always show all groups though)
 - Developer setup guide
+- Beta tester setup guide
 - Send e-mail asynchronously
 - Handle bounced e-mail
 - Windows installer (InstallShield?)
