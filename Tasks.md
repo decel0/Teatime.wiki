@@ -30,6 +30,5 @@ Done (reverse chrono)
 - Load data from e-mail account
 - E-mail account selector
 - Basic UI
-- Learning
-  - WPF fundamentals
-  - E-Mail fundamentals
+- Learn WPF fundamentals
+- Learn SMTP and IMAP fundamentals
