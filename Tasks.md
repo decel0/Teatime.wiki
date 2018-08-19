@@ -1,5 +1,7 @@
 Todo (prioritized)
 
+- E-mail account configuration dialog
+- Addressbook
 - Week selector for topics (show topics modified that week; always show all groups though)
 - Database
   - Store data in SQLite and don't reprocess e-mail every time
@@ -14,6 +16,7 @@ Todo (prioritized)
 
 Done (reverse chrono)
 
+- Add log
 - Add topic
 - Create group
 - Reload data from e-mail account
