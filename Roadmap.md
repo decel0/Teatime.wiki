@@ -9,10 +9,8 @@ Release 2
 Release 3
 * Windows installer
 
-Release 4
+Later
 * Android
 * iOS
-
-Release 5
 * Linux
 * macOS
