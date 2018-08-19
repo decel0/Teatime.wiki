@@ -25,7 +25,6 @@ Done (reverse chrono)
 - Add topic
 - Create group
 - Add message
-- Reload data from e-mail account
 - Send e-mail
 - Load data from e-mail account
 - E-mail account selector
