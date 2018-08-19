@@ -1,7 +1,7 @@
 Release 1
+* Windows only
 * Basic functionality (groups, topics, messages)
 * Manual install
-* Windows only
 
 Release 2
 * More functionality (avatars, pictures, likes) 
