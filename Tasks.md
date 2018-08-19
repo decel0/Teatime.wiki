@@ -29,9 +29,6 @@ Done (reverse chrono)
 - Send e-mail
 - Load data from e-mail account
 - E-mail account selector
-- E-Mail Transport
-  - Send updates
-  - Receive updates
 - Basic UI
 - Learning
   - WPF fundamentals
