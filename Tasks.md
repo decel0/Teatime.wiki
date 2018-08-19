@@ -2,11 +2,11 @@ Todo (prioritized)
 
 - E-mail account configuration dialog
 - Address book
-- Week selector for topics (show topics modified that week; always show all groups though)
-- Database
+- Local database
   - Store data in SQLite and don't reprocess e-mail every time
     - Probably use https://github.com/praeclarum/sqlite-net
       - Works with Xamarin Forms and should work with WPF
+- Week selector for topics (show topics modified that week; always show all groups though)
 - Write developer setup guide
 - NASTY: Handle bounced e-mail
 - NASTY: Create Windows installer (InstallShield?)
