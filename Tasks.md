@@ -8,12 +8,13 @@ Todo (prioritized)
       - Works with Xamarin Forms and should work with WPF
 - SSL for IMAP and SMTP
 - Week selector for topics (show topics modified that week; always show all groups though)
-- Write developer setup guide
-- NASTY: Handle bounced e-mail
-- NASTY: Create Windows installer (InstallShield?)
-- Avatar images next to initials
-- Like
+- Developer setup guide
+- Handle bounced e-mail
+- Windows installer (InstallShield?)
+- Avatars
+- Likes
 - Pictures
+- Auto-delete topics that haven't been touched in 4 weeks
 
 Done (reverse chrono)
 
