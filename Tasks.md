@@ -24,6 +24,7 @@ Done (reverse chrono)
 - Add log
 - Add topic
 - Create group
+- Add message
 - Reload data from e-mail account
 - Send e-mail
 - Load data from e-mail account
