@@ -1,15 +1,15 @@
-Release 1
+## Release 1
 * Windows only
 * Basic functionality (groups, topics, messages)
 * Manual install
 
-Release 2
+## Release 2
 * More functionality (avatars, pictures, likes) 
 
-Release 3
+## Release 3
 * Windows installer
 
-Later
+## Later
 * Android
 * iOS
 * Linux
