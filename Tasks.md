@@ -14,6 +14,7 @@ Todo (prioritized)
 - Avatars
 - Likes
 - Pictures
+- Auto-save pictures to folder using custom naming scheme
 - Auto-delete topics that haven't been touched in 4 weeks
 
 Done (reverse chrono)
