@@ -7,7 +7,7 @@ Release 2
 * More functionality (avatars, pictures, likes) 
 
 Release 3
-* Installer
+* Windows installer
 
 Release 4
 * Android
