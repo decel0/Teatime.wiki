@@ -1,7 +1,7 @@
 Todo (prioritized)
 
-- E-mail account configuration dialog
-- Address book
+- **E-mail account configuration dialog**
+- **Address book**
 - Local database
   - Store data in SQLite and don't reprocess e-mail every time
     - Probably use https://github.com/praeclarum/sqlite-net
