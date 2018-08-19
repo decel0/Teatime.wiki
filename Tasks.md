@@ -1,7 +1,8 @@
-## Todo (prioritized)
+## In Progress
+- E-mail account configuration dialog
+- Address book
 
-- **E-mail account configuration dialog**
-- **Address book**
+## Todo (prioritized)
 - Local database
   - Store data in SQLite and don't reprocess e-mail every time
     - Probably use https://github.com/praeclarum/sqlite-net
@@ -20,7 +21,6 @@
 - Auto-delete topics that haven't been touched in 4 weeks
 
 ## Done (reverse chrono)
-
 - Add log
 - Add topic
 - Create group
