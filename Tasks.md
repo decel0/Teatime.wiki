@@ -4,9 +4,6 @@
 
 ## Todo (prioritized)
 - Local database
-  - Store data in SQLite and don't reprocess e-mail every time
-    - Probably use https://github.com/praeclarum/sqlite-net
-      - Works with Xamarin Forms and should work with WPF
 - SSL for IMAP and SMTP
 - Week selector for topics (show topics modified that week; always show all groups though)
 - Developer setup guide
